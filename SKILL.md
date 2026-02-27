@@ -1,6 +1,6 @@
 ---
 name: app-store-opportunity-research
-description: Full-pipeline App Store opportunity research. Discovers underserved niches, analyzes competitor gaps, produces revenue-validated top-3 opportunity reports, writes MVP PRDs, and builds working prototypes on Rork — all automated through browser research.
+description: Full-pipeline App Store opportunity research. Discovers underserved niches, analyzes competitor gaps, produces revenue-validated top-3 opportunity reports, writes MVP PRDs, and builds working prototypes on Rork (https://rork.com/?ref=frederik) — all automated through browser research.
 metadata:
   tags: app-store, research, mobile-app, competitor-analysis, market-research, prd, prototype, rork, indie-hacker, startup
 ---
@@ -13,14 +13,14 @@ Use this skill when the user wants to:
 - Analyze competitor apps (ratings, reviews, revenue, gaps)
 - Generate a top-3 opportunity report with revenue validation
 - Write a detailed MVP Product Requirements Document (PRD)
-- Build a working prototype from the PRD on Rork
+- Build a working prototype from the PRD on [Rork](https://rork.com/?ref=frederik)
 
 Trigger phrases: "find app opportunities", "app store research", "what app should I build", "research this app category", "find a gap in the app store"
 
 ## Prerequisites
 
 - **Chrome browser** with Claude in Chrome extension (for App Store browsing)
-- **Rork account** at https://rork.com (for prototype building, optional)
+- **Rork account** at [rork.com](https://rork.com/?ref=frederik) (for prototype building, optional)
 - No API keys required — all research is done through live browser interaction
 
 ## Pipeline Overview
@@ -196,7 +196,7 @@ Once the user selects an opportunity, write a comprehensive PRD with these secti
 
 If the user has a Rork account, build a working prototype:
 
-1. **Navigate to** https://rork.com
+1. **Navigate to** [rork.com](https://rork.com/?ref=frederik)
 2. **Select model:** Opus 4.6 (or latest available)
 3. **Write the prompt** — Condense the PRD into a detailed Rork prompt covering:
    - App name and purpose (1 sentence)
@@ -279,7 +279,7 @@ A complete session produces:
 1. **Category research notes** — charts analysis, competitor list
 2. **Top 3 Opportunity Report** — ranked with revenue validation
 3. **MVP PRD** — 16-section document with full specs
-4. **Working prototype** — live on Rork with shareable URL
+4. **Working prototype** — live on [Rork](https://rork.com/?ref=frederik) with shareable URL
 5. **Go-to-market notes** — pricing, channels, launch plan
 
 All in ~30-45 minutes of automated research and building.
